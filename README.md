@@ -2,7 +2,7 @@
 
 **End-to-end food-delivery business analytics | Python · SQL · Unit Economics · Experiment Analysis · Streamlit**
 
-[![Live Dashboard](https://img.shields.io/badge/Live%20Dashboard-Open%20Streamlit-ff4b4b?logo=streamlit&logoColor=white)](https://zippto-night-owl-analysisgit-pvrsfvnjb4rzv4jtwqs3sk.streamlit.app/)
+[![Live Dashboard](https://img.shields.io/badge/Live%20Dashboard-Open%20Streamlit-ff4b4b?logo=streamlit&logoColor=white)](https://zippto-night-owl-analysis-nqvtwcysnrcsyly9ekmqzx.streamlit.app/)
 [![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white)](https://www.python.org/)
 [![Analytics](https://img.shields.io/badge/Focus-Business%20Analytics-6f42c1)]()
 
@@ -121,7 +121,7 @@ streamlit run dashboard/app.py
 
 Explore the deployed interactive dashboard:
 
-**[Launch Zippto Night Owl CFO Decision Dashboard](https://zippto-night-owl-analysisgit-pvrsfvnjb4rzv4jtwqs3sk.streamlit.app/)**
+**[Launch Zippto Night Owl CFO Decision Dashboard](https://zippto-night-owl-analysis-nqvtwcysnrcsyly9ekmqzx.streamlit.app/)**
 
 ## Business Takeaway
 
@@ -143,4 +143,4 @@ The results snapshot shows a clear difference between night and day contribution
 
 **Project:** Zippto Night Owl Analysis  
 **Author:** [Sneha Jalihal](https://github.com/snehajalihal)  
-**Dashboard:** [Streamlit App](https://zippto-night-owl-analysisgit-pvrsfvnjb4rzv4jtwqs3sk.streamlit.app/)
+**Dashboard:** [Streamlit App](https://zippto-night-owl-analysis-nqvtwcysnrcsyly9ekmqzx.streamlit.app/)
